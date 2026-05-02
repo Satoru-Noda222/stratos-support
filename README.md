@@ -2,7 +2,7 @@
 
 Privacy Policy, Terms of Service, and Support FAQ for the iOS app **Stratos Lift**.
 
-Live site: https://satorunoda.github.io/stratos-support/
+Live site: https://satoru-noda222.github.io/stratos-support/
 
 - [Privacy Policy](docs/privacy.md)
 - [Terms of Service](docs/terms.md)
