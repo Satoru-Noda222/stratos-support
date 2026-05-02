@@ -1,0 +1,6 @@
+title: Stratos Lift
+description: AI-powered strength training with deviation score and progressive overload coaching.
+theme: jekyll-theme-cayman
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
