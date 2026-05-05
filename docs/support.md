@@ -11,13 +11,13 @@ A. いいえ。すべてのデータは iPhone 内のローカルデータベー
 A. 設定 → 言語 から「システム / 日本語 / English」を選択できます。
 
 **Q. 偏差値はどう計算されていますか？**
-A. 体重・性別ごとの強度ベンチマーク（一般的な統計分布）に対して、あなたの 1RM（推定最大挙上重量）を比較しています。スコア 50 が中央値、60 で上位 16%、70 で上位 2% に相当します。
+A. 公開されている強度ベンチマーク（StrengthLevel 等）の正規分布近似を参考値として使い、あなたの 1RM（推定最大挙上重量）÷ 体重を比較しています。スコア 50 が中央値、60 で上位 16%、70 で上位 2% に相当する参考指標です。順位を断定するものではありません。
 
-**Q. AI 提案の根拠は？**
-A. 直近のセットの重量・レップ・RPE から、漸進性過負荷の法則に基づいて次回値を計算しています。完全にローカルで動作し、外部 API は使用しません。
+**Q. 次セット提案の根拠は？**
+A. 直近のセットの重量・レップ・RPE から、漸進性過負荷の法則に基づくルールベースのロジックで次回値を計算しています。完全にローカルで動作し、外部 API・機械学習モデルは使用していません。
 
 **Q. データを別端末に移行できますか？**
-A. 現バージョンではローカル専用のためエクスポート機能はありません。今後のアップデートで対応予定です。
+A. 設定 → データエクスポート から、すべての記録を CSV ファイルで書き出せます。書き出した CSV は他のアプリやスプレッドシートで読み込めます。アプリ間自動同期は今後のアップデートで検討中です。
 
 **Q. アプリが起動しません**
 A. iPhone を一度再起動してから再度お試しください。問題が続く場合は下記までご連絡ください。
@@ -41,13 +41,13 @@ A. No. All data is stored only in a local database on your iPhone. No account is
 A. Go to Settings → Language and pick System / 日本語 / English.
 
 **Q. How is the deviation score calculated?**
-A. Your estimated 1RM is compared against population strength benchmarks for your weight and gender. A score of 50 is the median; 60 ≈ top 16%, 70 ≈ top 2%.
+A. Your estimated 1RM-to-bodyweight ratio is compared against public strength benchmarks (StrengthLevel-style normal-distribution references) for your weight and gender. A score of 50 is the median; 60 ≈ top 16%, 70 ≈ top 2%. Treat it as a directional indicator, not a precise rank.
 
-**Q. What's the basis for AI suggestions?**
-A. The Coach reads your last set's weight, reps, and RPE and applies progressive-overload rules to recommend the next set. Everything runs on-device — no external API.
+**Q. What's the basis for next-set suggestions?**
+A. The Coach reads your last set's weight, reps, and RPE and applies a rule-based progressive-overload heuristic to recommend the next set. Everything runs on-device — no external API, no machine-learning model.
 
-**Q. Can I migrate data to another device?**
-A. Not yet. Local-only by design in this version; export/import is on the roadmap.
+**Q. Can I export or migrate my data?**
+A. Yes. Settings → Data Export lets you write all your sets to a CSV file you can open in other apps or spreadsheets. App-to-app auto-sync is on the roadmap.
 
 **Q. The app won't launch.**
 A. Try restarting your iPhone first. If the issue persists, please contact us.
