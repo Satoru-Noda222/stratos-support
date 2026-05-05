@@ -1,4 +1,4 @@
-# Stratos – Support / サポート
+# Stratos Lift – Support / サポート
 
 ## 日本語
 

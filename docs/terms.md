@@ -1,4 +1,4 @@
-# Stratos 利用規約 / Terms of Service
+# Stratos Lift 利用規約 / Terms of Service
 
 最終更新 / Last updated: 2026-05-02
 
@@ -8,7 +8,7 @@
 
 ### 第1条（適用）
 
-本利用規約（以下「本規約」）は、Satoru Noda（以下「開発者」）が提供する iOS アプリ「Stratos」（以下「本アプリ」）の利用条件を定めるものです。利用者は本アプリを使用することにより、本規約に同意したものとみなされます。
+本利用規約（以下「本規約」）は、Satoru Noda（以下「開発者」）が提供する iOS アプリ「Stratos Lift」（以下「本アプリ」）の利用条件を定めるものです。利用者は本アプリを使用することにより、本規約に同意したものとみなされます。
 
 ### 第2条（利用料金）
 
@@ -54,7 +54,7 @@
 
 ### 1. Acceptance
 
-These Terms of Service ("Terms") govern your use of the iOS application "Stratos" ("the App") provided by Satoru Noda ("Developer"). By using the App, you agree to be bound by these Terms.
+These Terms of Service ("Terms") govern your use of the iOS application "Stratos Lift" ("the App") provided by Satoru Noda ("Developer"). By using the App, you agree to be bound by these Terms.
 
 ### 2. Pricing
 

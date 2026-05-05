@@ -1,4 +1,4 @@
-# Stratos プライバシーポリシー / Privacy Policy
+# Stratos Lift プライバシーポリシー / Privacy Policy
 
 最終更新 / Last updated: 2026-04-30
 
@@ -8,7 +8,7 @@
 
 ### 個人情報の取り扱いについて
 
-Stratos（以下「本アプリ」）は、ユーザーのプライバシーを最優先に設計されています。本ポリシーは、本アプリが扱う情報と、それをどのように保護しているかを説明します。
+Stratos Lift（以下「本アプリ」）は、ユーザーのプライバシーを最優先に設計されています。本ポリシーは、本アプリが扱う情報と、それをどのように保護しているかを説明します。
 
 ### 1. 収集する情報
 
@@ -43,7 +43,7 @@ Stratos（以下「本アプリ」）は、ユーザーのプライバシーを�
 
 ### 6. iCloud バックアップ
 
-本アプリのデータは、ユーザーが iCloud バックアップを有効にしている場合に限り、iOS の標準機能としてバックアップされます。これは Apple のサービス上で行われ、Stratos 開発者がアクセスすることはありません。
+本アプリのデータは、ユーザーが iCloud バックアップを有効にしている場合に限り、iOS の標準機能としてバックアップされます。これは Apple のサービス上で行われ、Stratos Lift 開発者がアクセスすることはありません。
 
 ### 7. お子様のプライバシー
 
@@ -64,7 +64,7 @@ Stratos（以下「本アプリ」）は、ユーザーのプライバシーを�
 
 ### Privacy commitment
 
-Stratos ("the App") is designed with privacy as the primary requirement. This policy explains what data the App handles and how it is protected.
+Stratos Lift ("the App") is designed with privacy as the primary requirement. This policy explains what data the App handles and how it is protected.
 
 ### 1. Information stored
 
@@ -99,7 +99,7 @@ Removing the App removes its database entirely. No copies remain in any cloud.
 
 ### 6. iCloud backup
 
-If you have iCloud backup enabled on your device, your App data is included in that backup as a standard iOS function. Backups are managed by Apple; the Stratos developer has no access to them.
+If you have iCloud backup enabled on your device, your App data is included in that backup as a standard iOS function. Backups are managed by Apple; the Stratos Lift developer has no access to them.
 
 ### 7. Children's privacy
 
